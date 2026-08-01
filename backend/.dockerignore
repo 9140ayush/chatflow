@@ -1,0 +1,22 @@
+# Ignore build outputs
+target/
+
+# Ignore IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Ignore Git files
+.git/
+.gitignore
+
+# Ignore logs
+*.log
+logs/
+
+# Ignore Node.js and OS-specific files
+node_modules/
+.DS_Store
+Thumbs.db
